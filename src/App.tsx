@@ -413,10 +413,7 @@ export default function App() {
           </FadeInUp>
         </div>
 
-        <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center text-neutral-500">
-          <span className="text-xs tracking-widest uppercase mb-1">Scroll</span>
-          <IconChevronDown />
-        </div>
+      
       </section>
 
       {/* About Section */}
